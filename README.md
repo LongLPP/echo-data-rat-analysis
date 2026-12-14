@@ -42,9 +42,8 @@
 | [docs/05-runtime-behavior.md](docs/05-runtime-behavior.md) | 隔离环境实测的行为时间线 |
 | [docs/06-infrastructure.md](docs/06-infrastructure.md) | 域名链、IP、证书、注册信息画像 |
 | [docs/07-detection.md](docs/07-detection.md) | 主机侧/网络侧检测与狩猎方法 |
-| [docs/08-iocs.md](docs/08-iocs.md) | IOC 清单（域名/IP/证书/文件指纹） |
-| [docs/09-attribution.md](docs/09-attribution.md) | 代码来源判定：为何是自研而非二开 |
-| [docs/10-defensive-notes.md](docs/10-defensive-notes.md) | 处置建议与加固 |
+| [docs/08-ioc.md](docs/08-ioc.md) | IOC 清单（域名/IP/证书/文件指纹） |
+| [docs/09-origin.md](docs/09-origin.md) | 代码来源判定：为何是自研而非二开 |
 
 ## 关键结论速览
 
@@ -55,7 +54,7 @@
    正则引擎、字节码虚拟机、六种加密货币地址编解码。
 3. **定向窃号**：`domain/telegram/src/batch/{scanner,catalog,packer}.rs` 三件套专门做
    「扫描 tdata → 编目 → 打包上传」，是「成品号」生产线的作业工具，不是通用远控。
-4. **C2 基础设施**：`jh.iixjed.com` 两级 CNAME 隐藏，A 记录跨云跨洲轮换；
+4. **C2 基础设施**：`jh.iixjed.com` 经三层 CNAME 套娃隐藏，A 记录跨云跨洲轮换；
    域名注册到投递仅 13 天；证书现签。
 5. **抗封锁设计**：DoH 多供应商冗余、TCP-over-WebSocket 隧道、SOCKS5、DoH 失败自动降级。
 
@@ -72,5 +71,5 @@
 如果你在自己的报告中引用本分析：
 
 ```
-Echo Data RAT Analysis (2026-12), GitHub: <your-repo>
+Echo Data RAT Analysis (2026-12). 本仓库的架构与行为分析文档。
 ```
