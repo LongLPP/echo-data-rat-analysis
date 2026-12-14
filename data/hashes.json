@@ -1,0 +1,44 @@
+[
+  {
+    "file": "Echo Data成品号商城.exe",
+    "size": 6858148,
+    "md5": "dbef858e6ef9389cbb877be9e5e8b6ca",
+    "sha256": "3ee1dc5c291d857bf313123aea5ff7147ce2a381a84fb874adf290ba20cb6902"
+  },
+  {
+    "file": "core_rat.exe",
+    "size": 2524160,
+    "md5": "44aa9123807ce0e741aedce6c847936e",
+    "sha256": "a6c656c48a410320beeb771c254e2385cfb0c9711eedf14dba290f83504a649d"
+  },
+  {
+    "file": "stage3.bin",
+    "size": 2528256,
+    "md5": "95682e188710d8b3f8bce6f21bfe00d4",
+    "sha256": "1f3ad5a065d44ee5ce999345f8dbc888590d6afdb13319e44a73b3e6a4a60877"
+  },
+  {
+    "file": "hidden.bin",
+    "size": 1773185,
+    "md5": "c17ad6194fe91d1c9e01edfb5a6fc2b2",
+    "sha256": "1ce17cb85ebe66d6ff2c691e252d702b63df4143546bc103ca4a4cc12895b260"
+  },
+  {
+    "file": "payload_stage3.exe",
+    "size": 3710935,
+    "md5": "ff76a48eee1aca8c8a17606ce5c05800",
+    "sha256": "b2d9eb96bd33684d0fd233ceacc7ff54c3a6b7a8accb3fb2fb8a261870581e26"
+  },
+  {
+    "file": "stage2.bin",
+    "size": 1768821,
+    "md5": "bd98d50735af5515f5ede3608405a9b2",
+    "sha256": "d210c95b5e4a540290e38d017786d3eee07b7e5a9f28c4e2ceba74e62c31f2d0"
+  },
+  {
+    "file": "banner.png",
+    "size": 123489,
+    "md5": "f745c2277edd41157137971c71b443f3",
+    "sha256": "a03ecf05aeb68c5369adc6c26d1ae82b5041880ecf4ec3a545987700733e5e8f"
+  }
+]

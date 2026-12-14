@@ -1,0 +1,20 @@
+{
+  "third_party": [
+    {
+      "name": "ahash",
+      "version": "0.8.12",
+      "purpose": "快速哈希"
+    },
+    {
+      "name": "hashbrown",
+      "version": "0.14.5",
+      "purpose": "哈希表底层"
+    },
+    {
+      "name": "miniz_oxide",
+      "version": "0.7.4",
+      "purpose": "deflate 压缩"
+    }
+  ],
+  "note": "穷举二进制内 index.crates.io 路径所得全部第三方依赖"
+}

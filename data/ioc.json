@@ -1,0 +1,37 @@
+{
+  "domains": {
+    "c2": "jh.iixjed.com",
+    "cname_chain": [
+      "q3bhv5kd.lgctufsvkgb.love2077.com",
+      "xt36w8zsoivz5.love2077.com"
+    ],
+    "roots": [
+      "iixjed.com",
+      "love2077.com"
+    ]
+  },
+  "ips": {
+    "57.180.210.96": "AS16509 AWS ap-northeast-1",
+    "57.181.231.157": "AS16509 AWS ap-northeast-1",
+    "45.150.167.82": "AS201106 Spartan Host",
+    "45.150.167.131": "AS201106 Spartan Host"
+  },
+  "tls": {
+    "issuer": "Let's Encrypt",
+    "issued": "2026-12-04",
+    "type": "DV wildcard"
+  },
+  "constants": [
+    "STEGR1",
+    ".mtdH",
+    "ExtBridgeSessionInitData",
+    "VM_GAS_EXHAUSTED",
+    "tdata_unreadable"
+  ],
+  "behavior": {
+    "reconnect_per_hour": 327,
+    "up_down_ratio": "14:1",
+    "exfil_kb_per_min": "180-224",
+    "heartbeat_bytes_per_min": "6-18"
+  }
+}

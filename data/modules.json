@@ -1,0 +1,132 @@
+{
+  "total_modules": 95,
+  "crates": {
+    "app": [
+      "crates\\app\\src\\app\\archive_cleanup.rs",
+      "crates\\app\\src\\app\\device_profile.rs",
+      "crates\\app\\src\\bootstrap\\config_buffer.rs",
+      "crates\\app\\src\\config\\mod.rs",
+      "crates\\app\\src\\cryptoaddr\\base58.rs",
+      "crates\\app\\src\\cryptoaddr\\bech32.rs",
+      "crates\\app\\src\\cryptoaddr\\cashaddr.rs",
+      "crates\\app\\src\\cryptoaddr\\keccak.rs",
+      "crates\\app\\src\\cryptoaddr\\mod.rs",
+      "crates\\app\\src\\cryptoaddr\\monero.rs",
+      "crates\\app\\src\\cryptoaddr\\stellar.rs",
+      "crates\\app\\src\\device_identity.rs",
+      "crates\\app\\src\\runtime\\desktop_input\\queue.rs",
+      "crates\\app\\src\\runtime\\desktop_input\\worker.rs",
+      "crates\\app\\src\\runtime\\loop.rs",
+      "crates\\app\\src\\session\\endpoints\\discovery\\work.rs",
+      "crates\\app\\src\\session\\endpoints\\select\\measure.rs",
+      "crates\\app\\src\\session\\endpoints\\select\\pipeline\\runtime.rs",
+      "crates\\app\\src\\session\\endpoints\\select\\pipeline\\state.rs",
+      "crates\\app\\src\\session\\endpoints\\select\\score.rs",
+      "crates\\app\\src\\session\\extbridge.rs",
+      "crates\\app\\src\\session\\network_time.rs",
+      "crates\\app\\src\\session\\proxy_data\\data_loop.rs",
+      "crates\\app\\src\\session\\proxy_data\\downstream_replay.rs",
+      "crates\\app\\src\\session\\proxy_data\\target\\reads.rs",
+      "crates\\app\\src\\status_change.rs"
+    ],
+    "domain/browser": [
+      "crates\\domain\\browser\\src\\clean\\cleaner.rs",
+      "crates\\domain\\browser\\src\\clean\\registry.rs"
+    ],
+    "domain/clipboard": [
+      "crates\\domain\\clipboard\\src\\hijack\\replace.rs"
+    ],
+    "domain/desktop": [
+      "crates\\domain\\desktop\\src\\input\\ownership.rs",
+      "crates\\domain\\desktop\\src\\session.rs",
+      "crates\\domain\\desktop\\src\\session\\capture.rs",
+      "crates\\domain\\desktop\\src\\session\\image.rs"
+    ],
+    "domain/file": [
+      "crates\\domain\\file\\src\\command.rs",
+      "crates\\domain\\file\\src\\search\\entry.rs",
+      "crates\\domain\\file\\src\\search\\mft_index.rs",
+      "crates\\domain\\file\\src\\search\\scan.rs"
+    ],
+    "domain/host": [
+      "crates\\domain\\host\\src\\process.rs"
+    ],
+    "domain/keyboard": [
+      "crates\\domain\\keyboard\\src\\listener.rs"
+    ],
+    "domain/plugin": [
+      "crates\\domain\\plugin\\src\\pluginloader\\map.rs",
+      "crates\\domain\\plugin\\src\\pluginloader\\pe.rs",
+      "crates\\domain\\plugin\\src\\pluginrunner\\artifact_stage.rs",
+      "crates\\domain\\plugin\\src\\pluginrunner\\decrypt.rs",
+      "crates\\domain\\plugin\\src\\pluginrunner\\runner.rs"
+    ],
+    "domain/proxy_flow": [
+      "crates\\domain\\proxy_flow\\src\\flow.rs",
+      "crates\\domain\\proxy_flow\\src\\recovery.rs",
+      "crates\\domain\\proxy_flow\\src\\retirement.rs"
+    ],
+    "domain/proxy_forward": [
+      "crates\\domain\\proxy_forward\\src\\recovery.rs",
+      "crates\\domain\\proxy_forward\\src\\runtime.rs"
+    ],
+    "domain/telegram": [
+      "crates\\domain\\telegram\\src\\batch\\catalog.rs",
+      "crates\\domain\\telegram\\src\\batch\\packer.rs",
+      "crates\\domain\\telegram\\src\\batch\\scanner.rs"
+    ],
+    "domain/terminal": [
+      "crates\\domain\\terminal\\src\\session.rs"
+    ],
+    "http": [
+      "crates\\http\\src\\entity.rs"
+    ],
+    "infra": [
+      "crates\\infra\\src\\crash\\recovery.rs",
+      "crates\\infra\\src\\desktop_input\\windows.rs",
+      "crates\\infra\\src\\dnsresolve\\dial.rs",
+      "crates\\infra\\src\\dnsresolve\\doh\\http.rs",
+      "crates\\infra\\src\\dnsresolve\\doh\\wire.rs",
+      "crates\\infra\\src\\dnsresolve\\resolver\\segment.rs",
+      "crates\\infra\\src\\dnsresolve\\screen_evidence.rs",
+      "crates\\infra\\src\\input_hook\\mod.rs",
+      "crates\\infra\\src\\jpegenc\\dct.rs",
+      "crates\\infra\\src\\jpegenc\\mod.rs",
+      "crates\\infra\\src\\json\\parse.rs",
+      "crates\\infra\\src\\json\\serialize.rs",
+      "crates\\infra\\src\\json\\value.rs",
+      "crates\\infra\\src\\local_store\\anchor.rs",
+      "crates\\infra\\src\\local_store\\resolve.rs",
+      "crates\\infra\\src\\minirex.rs",
+      "crates\\infra\\src\\mxvm\\cells.rs",
+      "crates\\infra\\src\\mxvm\\dialect.rs",
+      "crates\\infra\\src\\mxvm\\pathdecode.rs",
+      "crates\\infra\\src\\mxvm\\vm.rs",
+      "crates\\infra\\src\\netroute\\heur\\ports.rs",
+      "crates\\infra\\src\\netroute\\manager\\state.rs",
+      "crates\\infra\\src\\netroute\\probe\\pac.rs",
+      "crates\\infra\\src\\netroute\\probe\\transport.rs",
+      "crates\\infra\\src\\netroute\\scan\\coordinator\\round.rs",
+      "crates\\infra\\src\\netroute\\scan\\screen\\tunnel.rs",
+      "crates\\infra\\src\\netroute\\scan\\verdict.rs",
+      "crates\\infra\\src\\netroute\\socks5\\io.rs",
+      "crates\\infra\\src\\netroute\\socks5\\protocol.rs",
+      "crates\\infra\\src\\neturl\\mod.rs",
+      "crates\\infra\\src\\transport\\crypto.rs",
+      "crates\\infra\\src\\transport\\http_client\\dial.rs",
+      "crates\\infra\\src\\transport\\http_client\\pool.rs",
+      "crates\\infra\\src\\transport\\http_client\\stream.rs",
+      "crates\\infra\\src\\transport\\http_over_ws\\mux.rs",
+      "crates\\infra\\src\\transport\\http_over_ws\\wire.rs",
+      "crates\\infra\\src\\transport\\session.rs",
+      "crates\\infra\\src\\zip_stream.rs",
+      "crates\\infra\\src\\ziparc.rs"
+    ],
+    "tunnel_wire": [
+      "crates\\tunnel_wire\\src\\codec.rs"
+    ],
+    "ws": [
+      "crates\\ws\\src\\frame.rs"
+    ]
+  }
+}
