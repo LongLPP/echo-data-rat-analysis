@@ -71,5 +71,6 @@
 如果你在自己的报告中引用本分析：
 
 ```
-Echo Data RAT Analysis (2026-12). 本仓库的架构与行为分析文档。
+LongLPP. "Echo Data RAT Analysis" (2026-12).
+https://github.com/LongLPP/echo-data-rat-analysis
 ```
